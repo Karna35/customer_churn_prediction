@@ -1,0 +1,50 @@
+Final Predictions and Report
+
+## 1. Problem
+The objective is to predict whether telecom customers are likely to leave the company. This helps businesses identify customers at risk of churn.
+
+## 2. Data
+The Telco Customer Churn dataset was used. It contains customer information, service details, tenure, contract and billing details.
+
+The dataset was divided into 80% training data and 20% testing data.
+
+## 3. Method
+XGBoost was selected as the final model based on Task-3 model comparison.
+
+The following steps were performed:
+- Data cleaning and feature engineering.
+- Missing-value handling.
+- Categorical encoding and numerical scaling.
+- Class imbalance handling using scale_pos_weight.
+- Model training and final evaluation.
+- Model saved using joblib.
+- New customer predictions generated using predict_new.py.
+
+## 4. Results
+
+Model: XGBoost
+
+ROC-AUC: [ 0.8457]
+
+F1 Score: [ 0.6333]
+
+Confusion Matrix:
+[Enter actual result]
+
+The model generated churn probabilities and predicted customer churn status.
+
+## 5. Limitations
+- Predictions may not always be accurate.
+- Customer behaviour can change over time.
+- Model performance depends on data quality.
+- Some customer satisfaction factors may be missing.
+
+## 6. Recommendations
+- Provide attractive long-term contracts.
+- Improve customer support.
+- Improve internet service quality.
+- Offer suitable plans based on customer spending.
+- Provide retention offers to customers at risk of leaving.
+
+## 7. Conclusion
+The XGBoost model was trained and evaluated for customer churn prediction. The model was saved using joblib, and a Python prediction script was created to generate predictions for new customer records.
